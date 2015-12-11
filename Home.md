@@ -1,5 +1,7 @@
 # **Trabalho Final de Microcontroladores 2015 - UFSCar**
 
+[projeto]
+
 ## Grupo
 Bruno Williams Antunes Pereira 558222
 
@@ -17,9 +19,10 @@ O grupo deveria implementar um sistema de automação de baixa complexidade que 
 ##Proposta de projeto:
 O projeto consiste da implementação, por vezes teórica, do controle de um quarto de hotel utilizando um Arduino e um celular se comunicando via bluetooth.
 
+[app user]
 O usuário se conecta ao quarto via bluetooth, utilizando um aplicativo para android que foi desenvolvido por nós. Uma vez logado no aplicativo o usuário poderá controlar todas funções básicas do quarto pelo celular.
 
-[imagem 1]
+
 
 ##Componentes utilizados:
 * 1 arduino uno
@@ -51,12 +54,15 @@ O motor de passos é utilizado tanto para abrir e fechar a porta como a janela, 
 Um terceiro led foi usado para simbolizar a luz do quarto. Esse luz tem o diferencial de mudar a intensidade da iluminação de acordo com a vontade do usuário.
 
 Um display de lcd foi implementado ao projeto, onde na primeira linha exibe uma mensagem de preferencia do hotel, e na segunda uma mensagem de status.
+[porta fechando]
 
 
 ##Sobre o aplicativo:
 O aplicativo foi criado utilizando a ferramenta "mit.app inventor 2"
+[app foto]
+[app foto 2]
 
 Primeiramente o usuário precisa se conectar ao quarto. Caso a conexão seja bem sucedida, o aplicativo avisa o mesmo. Caso o bluetooth do celular não esteja ligado ao aplicativo também avisa na sua inicialização. Sempre é possível ver o Status da conexão clicando em "Checar Conexão".
 Dois botões de feedback informam o usuário a quantidade de comandos já executados e o tempo desde que o usuário está no quarto.
-
+[terminal]
 
