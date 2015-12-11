@@ -1,6 +1,6 @@
 # **Trabalho Final de Microcontroladores 2015 - UFSCar**
 
-![My projeto] (https://github.com/brunowilliamsap/microcontroladores/tree/master/Imagens/projeto.jpg)
+![My projeto] (https://github.com/brunowilliamsap/microcontroladores/blob/master/Imagens/projeto.jpg)
 
 ## Grupo
 Bruno Williams Antunes Pereira 558222
