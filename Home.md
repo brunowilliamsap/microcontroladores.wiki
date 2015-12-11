@@ -1,6 +1,6 @@
 # **Trabalho Final de Microcontroladores 2015 - UFSCar**
 
-[projeto]
+![My projeto] (https://github.com/brunowilliamsap/microcontroladores/tree/master/Imagens/projeto.png)
 
 ## Grupo
 Bruno Williams Antunes Pereira 558222
@@ -43,6 +43,9 @@ O usuário se conecta ao quarto via bluetooth, utilizando um aplicativo para and
 * diversos fios para conexão
 * 1 celular android
 
+##Esquema elétrico
+[plantaEletrica]
+
 ##Funcionamento
 O aplicativo do celular enviará caracteres do tipo char, que será recebido pelo módulo bluetooth. Este por sua vez envia as informações para o arduino que dependendo do caractere recebido executa uma função diferente.
 
@@ -66,3 +69,26 @@ Primeiramente o usuário precisa se conectar ao quarto. Caso a conexão seja bem
 Dois botões de feedback informam o usuário a quantidade de comandos já executados e o tempo desde que o usuário está no quarto.
 [terminal]
 
+## Outros trabalhos desta disciplina
+
+https://github.com/Power041/cancela
+
+https://github.com/jblsouza/Lab-Mic-A
+
+https://github.com/iksmada/TuringMachine
+
+https://github.com/Fonseka100/MIC-Amaciante
+
+https://github.com/matheusvervloet/girassolar
+
+https://github.com/alex-dias/TrabalhoFinalMIC2015
+
+https://github.com/gustavocesarlos/trabalhofinalMic
+
+https://github.com/gabrielNT/LabMicApl_TrabalhoFinal
+
+https://github.com/brunowilliamsap/microcontroladores
+
+https://github.com/rodrigoa1990/Projeto-Microcontroladores
+
+https://github.com/matheusDeAlmeida/trabalhoFinalMicrocontroladores
