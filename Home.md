@@ -43,18 +43,20 @@ O usuário se conecta ao quarto via bluetooth, utilizando um aplicativo para and
 ##Funcionamento
 O aplicativo do celular enviará caracteres do tipo char, que será recebido pelo módulo bluetooth. Este por sua vez envia as informações para o arduino que dependendo do caractere recebido executa uma função diferente.
 
+
 O sensor de temperatura é monitorado a cada ciclo de loop e o ar condicionado é ligado quando a temperatura ambiente é maior do que a desejada pelo usuário.  A tolerância para o acionamento de ligar e desligar do ar condicionado é de 1 grau para mais ou para menos. Para representar o ligar e desligar do ar condicionado foi utilizado um led.
 
 O motor de passos é utilizado tanto para abrir e fechar a porta como a janela, o ideal era ter uma para cada função, mas como parte dessa aplicação é teórica, utilizaremos o mesmo motor para ambas aplicações. Para diferenciar cada uma delas utilizamos dois led's, sendo um ligado para indicar que o motor da porta está ligado e outro para o motor da janela.
 
 Um terceiro led foi usado para simbolizar a luz do quarto. Esse luz tem o diferencial de mudar a intensidade da iluminação de acordo com a vontade do usuário.
 
-Um display de lcd foi implementado ao projeto, onde ele exibirá a hora e a conta na primeira linha e o estado na segunda linha.
+Um display de lcd foi implementado ao projeto, onde na primeira linha exibe uma mensagem de preferencia do hotel, e na segunda uma mensagem de status.
 
 
 ##Sobre o aplicativo:
 O aplicativo foi criado utilizando a ferramenta "mit.app inventor 2"
 
 Primeiramente o usuário precisa se conectar ao quarto. Caso a conexão seja bem sucedida, o aplicativo avisa o mesmo. Caso o bluetooth do celular não esteja ligado ao aplicativo também avisa na sua inicialização. Sempre é possível ver o Status da conexão clicando em "Checar Conexão".
+Dois botões de feedback informam o usuário a quantidade de comandos já executados e o tempo desde que o usuário está no quarto.
 
 
