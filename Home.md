@@ -17,7 +17,7 @@ O grupo deveria implementar um sistema de automação de baixa complexidade que 
 ##Proposta de projeto:
 O projeto consiste da implementação, por vezes teórica, do controle de um quarto de hotel utilizando um Arduino e um celular se comunicando via bluetooth.
 
-O usuário se conecta ao quarto via bluetooth, utilizando um aplicativo para androide que foi desenvolvido por nós. Uma vez logado no aplicativo o usuário poderá controlar todas funções básicas do quarto pelo celular.
+O usuário se conecta ao quarto via bluetooth, utilizando um aplicativo para android que foi desenvolvido por nós. Uma vez logado no aplicativo o usuário poderá controlar todas funções básicas do quarto pelo celular.
 
 [imagem 1]
 
@@ -43,8 +43,7 @@ O usuário se conecta ao quarto via bluetooth, utilizando um aplicativo para and
 ##Funcionamento
 O aplicativo do celular enviará caracteres do tipo char, que será recebido pelo módulo bluetooth. Este por sua vez envia as informações para o arduino que dependendo do caractere recebido executa uma função diferente.
 
-O sensor de temperatura é monitorado a cada ciclo de loop e é controlado o ligar e desligar do ar condicionado visando 
-manter uma temperatura no quarto a qual o usuário escolheu. A tolerância para o acionamento de ligar e desligar do ar condicionado é de 1 grau para mais ou para menos. Para representar o ligar e desligar do ar condicionado foi utilizado um led.
+O sensor de temperatura é monitorado a cada ciclo de loop e o ar condicionado é ligado quando a temperatura ambiente é maior do que a desejada pelo usuário.  A tolerância para o acionamento de ligar e desligar do ar condicionado é de 1 grau para mais ou para menos. Para representar o ligar e desligar do ar condicionado foi utilizado um led.
 
 O motor de passos é utilizado tanto para abrir e fechar a porta como a janela, o ideal era ter uma para cada função, mas como parte dessa aplicação é teórica, utilizaremos o mesmo motor para ambas aplicações. Para diferenciar cada uma delas utilizamos dois led's, sendo um ligado para indicar que o motor da porta está ligado e outro para o motor da janela.
 
